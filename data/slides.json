@@ -1,0 +1,148 @@
+{
+  "config": {
+    "worldWidth": 9600,
+    "worldHeight": 5800,
+    "storagePrefix": "uae_"
+  },
+  "slides": [
+    {
+      "t": "COUNTRIES & CULTURES: United Arab Emirates (UAE)",
+      "b": [
+        "Presented by: Andra Akhmat Maulana/4.34.23.1.x<br>Oryza Ilyas Aryaduta/4.34.23.1.19<br>Rafi Raditya Wicaksana/4.34.23.1.20<br>Ragil Setyawan/4.34.23.1.21<br>Wahyu Nugroho/4.34.23.1.26",
+        "Class: RE-4B"
+      ],
+      "pos": [1200, 4800, -4]
+    },
+    {
+      "t": "Country Profile of the UAE",
+      "b": [
+        "Official Name: United Arab Emirates",
+        "Capital: Abu Dhabi",
+        "Location: Middle East, Western Asia",
+        "Population: Approximately 10–11 million people",
+        "Official Language: Arabic",
+        "Religion: Islam is the official religion",
+        "Currency: UAE Dirham (AED)",
+        "Government: Federation of seven emirates",
+        "Established: December 2, 1971"
+      ],
+      "pos": [3500, 4980, 3]
+    },
+    {
+      "t": "Traditional Foods in the UAE",
+      "b": [
+        "Machboos: Rice cooked with spices and meat, chicken, or fish.",
+        "Harees: A traditional dish made from wheat and meat, cooked until smooth.",
+        "Luqaimat: Sweet fried dough balls served with date syrup.",
+        "Dates and Arabic Coffee: Commonly served to guests as a symbol of hospitality.",
+        "Takeaway: Food is an important part of hospitality and social gatherings."
+      ],
+      "pos": [5800, 4740, -2]
+    },
+    {
+      "t": "Traditional Clothing",
+      "b": [
+        "Kandura: A long white robe commonly worn by Emirati men.",
+        "Ghutra: A headscarf worn by men, often secured with an agal.",
+        "Abaya: A long outer garment commonly worn by Emirati women.",
+        "Hijab: A head covering worn by many Muslim women.",
+        "Takeaway: Traditional clothing reflects modesty, identity, and cultural heritage."
+      ],
+      "pos": [8100, 4950, 5]
+    },
+    {
+      "t": "Festivals and Celebrations",
+      "b": [
+        "UAE National Day (December 2): Celebrates the formation of the UAE in 1971.",
+        "Eid al-Fitr: Celebrates the end of Ramadan with prayers, family gatherings, and food.",
+        "Eid al-Adha: A religious celebration involving prayer, family gatherings, and charity.",
+        "Traditional Weddings: Celebrations that involve family, music, food, and cultural traditions.",
+        "Takeaway: Family, religion, and national pride play important roles in celebrations."
+      ],
+      "pos": [8900, 3100, -5]
+    },
+    {
+      "t": "Food and Dining Culture",
+      "b": [
+        "Hospitality is highly valued in Emirati culture.",
+        "Guests are often offered Arabic coffee and dates.",
+        "Eat and accept food using your right hand.",
+        "It is polite to accept refreshments before discussing business.",
+        "Sharing food is a sign of friendship and respect.",
+        "Guests should respect local customs and religious practices."
+      ],
+      "pos": [6600, 2900, 3]
+    },
+    {
+      "t": "Communication Style & Body Language",
+      "b": [
+        "Communication is generally polite, respectful, and relationship-oriented.",
+        "Greetings and small talk are important before starting a conversation.",
+        "People may use formal titles when addressing elders or professionals.",
+        "Handshakes are common between people of the same gender.",
+        "Avoid offering a handshake to someone of the opposite gender unless they initiate it.",
+        "Use the right hand when giving or receiving items.",
+        "Avoid pointing your feet toward other people."
+      ],
+      "pos": [4300, 3100, -3]
+    },
+    {
+      "t": "Social Life & Cultural Values",
+      "b": [
+        "Family: Family relationships are highly valued.",
+        "Hospitality: Welcoming guests is an important cultural tradition.",
+        "Respect: Respect for elders and other people is encouraged.",
+        "Religion: Islam influences daily life, customs, and social practices.",
+        "Community: Cooperation, generosity, and social connections are important.",
+        "Tradition & Modernity: The UAE combines traditional values with modern lifestyles."
+      ],
+      "pos": [2000, 2900, 4]
+    },
+    {
+      "t": "Workplace and Business Culture",
+      "b": [
+        "Business relationships often depend on trust and personal connections.",
+        "Meetings may begin with greetings and small talk.",
+        "Respect for seniority and professional titles is important.",
+        "Patience and flexibility are useful when dealing with business matters.",
+        "Decision-making may involve senior leaders.",
+        "Punctuality and professional appearance are appreciated."
+      ],
+      "pos": [1200, 1200, -4]
+    },
+    {
+      "t": "Professional Etiquette in the UAE",
+      "b": [
+        "Dress professionally and modestly.",
+        "Greet people politely and respectfully.",
+        "Avoid interrupting during meetings.",
+        "Do not use inappropriate jokes about religion or culture.",
+        "Respect prayer times and religious holidays when scheduling meetings.",
+        "Use your right hand when exchanging business cards or documents.",
+        "Maintain a polite and professional attitude."
+      ],
+      "pos": [3500, 1000, 2]
+    },
+    {
+      "t": "Conclusion",
+      "b": [
+        "The UAE has a rich culture influenced by Arab traditions and Islamic values.",
+        "Hospitality, family, respect, and generosity are important cultural values.",
+        "Traditional food, clothing, festivals, and ceremonies reflect Emirati identity.",
+        "Understanding cultural etiquette helps people communicate and work effectively in the UAE.",
+        "Takeaway: Understanding culture is the key to building respect and strong relationships."
+      ],
+      "pos": [5800, 1200, -3]
+    },
+    {
+      "t": "References",
+      "b": [
+        "UAE Government Portal – About the UAE (u.ae/en/about-the-uae)",
+        "UAE Government Portal – Social Responsibility (u.ae)",
+        "UAE Government Portal – The Seven Emirates (u.ae)",
+        "UAE Ministry of Economy & Tourism (moet.gov.ae/en)"
+      ],
+      "pos": [8200, 1350, 0]
+    }
+  ]
+}
